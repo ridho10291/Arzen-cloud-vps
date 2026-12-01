@@ -1,0 +1,6 @@
+Untuk fitur Jalankan Script (v2.5), repo cicifalaen-code/ssh-vipies perlu 2 perubahan:
+1. Ganti isi Dockerfile dengan Dockerfile di folder ini (Edit > tempel > Commit).
+2. Tambah file baru run-app.sh (Add file > Upload files, atau Create new file dengan nama run-app.sh lalu tempel isinya).
+banner.sh dan README.md tidak diubah.
+Setelah commit, VPS lama perlu di-rebuild: di bot buka List VPS > pilih VPS > Jalankan Script > Jalankan.
+Tanpa 2 perubahan ini VPS tetap jalan normal, tapi script yang diatur lewat bot tidak akan dijalankan.
